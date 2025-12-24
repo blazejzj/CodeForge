@@ -12,6 +12,7 @@ import java.util.UUID;
 @Table(name = "users")
 @Component
 public class User {
+    @Getter @Setter
     private UUID id;
     @Getter @Setter
     private String username;
