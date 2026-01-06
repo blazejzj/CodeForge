@@ -13,7 +13,7 @@ public class UserRegistrationMapper {
         user.setUsername(dto.username());
         user.setEmail(dto.email());
         user.setDisplayName(dto.displayName());
-        user.setPassword_hash(dto.password());
+        user.setPassword(dto.password());
         return user;
     }
 

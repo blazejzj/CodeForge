@@ -1,5 +1,7 @@
 package org.blazejzj.codeforge.users.model;
 
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
 import jakarta.persistence.Table;
 import lombok.Getter;
 import lombok.Setter;
@@ -11,15 +13,16 @@ import java.util.UUID;
 
 @Table(name = "users")
 @Component
+@Entity
 public class User {
-    @Getter @Setter
+    @Getter @Setter @Id
     private UUID id;
     @Getter @Setter
     private String username;
     @Getter @Setter
     private String email;
     @Getter @Setter
-    private String password_hash;
+    private String password;
     @Getter @Setter
     private String displayName;
     @Getter @Setter

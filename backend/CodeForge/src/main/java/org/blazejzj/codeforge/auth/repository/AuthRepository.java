@@ -1,7 +1,14 @@
 package org.blazejzj.codeforge.auth.repository;
 
+import org.blazejzj.codeforge.users.model.User;
+import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
+import java.util.Optional;
+
 @Repository
-public class AuthRepository {
+public interface AuthRepository extends JpaRepository<User, Long> {
+    Optional<User> findByEmail(String email);
+    Optional<User> findByUsername(String username);
+
 }
